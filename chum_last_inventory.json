@@ -5,7 +5,8 @@
     "stock": 3,
     "limit": 15,
     "start": "2024-12-30 20:00",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_119203": {
     "name": "宮原梓",
@@ -13,7 +14,8 @@
     "stock": 9,
     "limit": 20,
     "start": "2025-01-21 21:00",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_122113": {
     "name": "宮原梓",
@@ -21,7 +23,8 @@
     "stock": 14,
     "limit": 20,
     "start": "2025-02-22 12:00",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_123150": {
     "name": "宮原梓",
@@ -29,7 +32,8 @@
     "stock": 9,
     "limit": 15,
     "start": "2025-03-04 22:30",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_124845": {
     "name": "宮原梓",
@@ -37,7 +41,8 @@
     "stock": 5,
     "limit": 10,
     "start": "2025-03-25 19:00",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_127277": {
     "name": "宮原梓",
@@ -45,7 +50,8 @@
     "stock": 19,
     "limit": 30,
     "start": "2025-04-21 22:06",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_128551": {
     "name": "宮原梓",
@@ -53,7 +59,8 @@
     "stock": 13,
     "limit": 30,
     "start": "2025-05-05 21:00",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_129193": {
     "name": "宮原梓",
@@ -61,7 +68,8 @@
     "stock": 12,
     "limit": 13,
     "start": "2025-05-12 19:05",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_129240": {
     "name": "宮原梓",
@@ -69,7 +77,8 @@
     "stock": 14,
     "limit": 30,
     "start": "2025-05-13 21:00",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_130845": {
     "name": "宮原梓",
@@ -77,7 +86,8 @@
     "stock": 9,
     "limit": 20,
     "start": "2025-06-01 21:30",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_131125": {
     "name": "宮原梓",
@@ -85,7 +95,8 @@
     "stock": 19,
     "limit": 40,
     "start": "2025-06-04 21:00",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_131279": {
     "name": "宮原梓",
@@ -93,7 +104,8 @@
     "stock": 6,
     "limit": 9,
     "start": "2025-06-07 14:05",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_133959": {
     "name": "宮原梓",
@@ -101,7 +113,8 @@
     "stock": 1,
     "limit": 20,
     "start": "2025-07-06 21:00",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_135500": {
     "name": "宮原梓",
@@ -109,7 +122,8 @@
     "stock": 16,
     "limit": 40,
     "start": "2025-07-24 20:00",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_135635": {
     "name": "宮原梓",
@@ -117,7 +131,8 @@
     "stock": 9,
     "limit": 20,
     "start": "2025-07-25 22:00",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_136232": {
     "name": "宮原梓",
@@ -125,7 +140,8 @@
     "stock": 9,
     "limit": 16,
     "start": "2025-07-31 19:40",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_137173": {
     "name": "宮原梓",
@@ -133,7 +149,8 @@
     "stock": 0,
     "limit": 15,
     "start": "2025-08-10 21:00",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_137700": {
     "name": "宮原梓",
@@ -141,7 +158,8 @@
     "stock": 9,
     "limit": 30,
     "start": "2025-08-16 19:00",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_140476": {
     "name": "宮原梓",
@@ -149,7 +167,8 @@
     "stock": 16,
     "limit": 40,
     "start": "2025-09-14 17:00",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_140637": {
     "name": "宮原梓",
@@ -157,7 +176,8 @@
     "stock": 0,
     "limit": 20,
     "start": "2025-09-15 21:30",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_140826": {
     "name": "宮原梓",
@@ -165,7 +185,8 @@
     "stock": 0,
     "limit": 10,
     "start": "2025-09-19 21:30",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_143931": {
     "name": "宮原梓",
@@ -173,7 +194,8 @@
     "stock": 0,
     "limit": 23,
     "start": "2025-10-22 21:30",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_144133": {
     "name": "宮原梓",
@@ -181,7 +203,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2025-10-24 21:00",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_145963": {
     "name": "宮原梓",
@@ -189,7 +212,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2025-11-10 21:30",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_151060": {
     "name": "宮原梓",
@@ -197,7 +221,8 @@
     "stock": 0,
     "limit": 25,
     "start": "2025-12-24 21:00",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_152149": {
     "name": "宮原梓",
@@ -205,7 +230,8 @@
     "stock": 0,
     "limit": 20,
     "start": "2025-12-31 19:45",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_154276": {
     "name": "宮原梓",
@@ -213,7 +239,8 @@
     "stock": 0,
     "limit": 20,
     "start": "2026-01-27 22:00",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_157921": {
     "name": "宮原梓",
@@ -221,7 +248,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2026-02-28 22:30",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_emotonana_117137": {
     "name": "江本夏渚",
@@ -229,7 +257,8 @@
     "stock": 7,
     "limit": 15,
     "start": "2024-12-30 20:00",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_emotonana_119198": {
     "name": "江本夏渚",
@@ -237,7 +266,8 @@
     "stock": 11,
     "limit": 20,
     "start": "2025-01-21 21:00",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_emotonana_122109": {
     "name": "江本夏渚",
@@ -245,7 +275,8 @@
     "stock": 10,
     "limit": 20,
     "start": "2025-02-22 12:00",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_emotonana_124843": {
     "name": "江本夏渚",
@@ -253,7 +284,8 @@
     "stock": 8,
     "limit": 15,
     "start": "2025-03-25 19:00",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_emotonana_127276": {
     "name": "江本夏渚",
@@ -261,7 +293,8 @@
     "stock": 17,
     "limit": 30,
     "start": "2025-04-21 22:05",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_emotonana_128548": {
     "name": "江本夏渚",
@@ -269,7 +302,8 @@
     "stock": 15,
     "limit": 30,
     "start": "2025-05-05 21:00",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_emotonana_129190": {
     "name": "江本夏渚",
@@ -277,7 +311,8 @@
     "stock": 9,
     "limit": 15,
     "start": "2025-05-12 19:05",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_emotonana_129237": {
     "name": "江本夏渚",
@@ -285,7 +320,8 @@
     "stock": 8,
     "limit": 30,
     "start": "2025-05-13 21:00",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_emotonana_130851": {
     "name": "江本夏渚",
@@ -293,7 +329,8 @@
     "stock": 9,
     "limit": 20,
     "start": "2025-06-01 21:30",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_emotonana_131121": {
     "name": "江本夏渚",
@@ -301,7 +338,8 @@
     "stock": 22,
     "limit": 40,
     "start": "2025-06-04 21:00",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_emotonana_131276": {
     "name": "江本夏渚",
@@ -309,7 +347,8 @@
     "stock": 7,
     "limit": 9,
     "start": "2025-06-07 14:05",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_emotonana_133956": {
     "name": "江本夏渚",
@@ -317,7 +356,8 @@
     "stock": 0,
     "limit": 20,
     "start": "2025-07-06 21:00",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_emotonana_135497": {
     "name": "江本夏渚",
@@ -325,7 +365,8 @@
     "stock": 21,
     "limit": 40,
     "start": "2025-07-24 20:00",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_emotonana_135631": {
     "name": "江本夏渚",
@@ -333,7 +374,8 @@
     "stock": 6,
     "limit": 20,
     "start": "2025-07-25 22:00",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_emotonana_136229": {
     "name": "江本夏渚",
@@ -341,7 +383,8 @@
     "stock": 15,
     "limit": 21,
     "start": "2025-07-31 19:40",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_emotonana_137177": {
     "name": "江本夏渚",
@@ -349,7 +392,8 @@
     "stock": 0,
     "limit": 15,
     "start": "2025-08-10 21:00",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_emotonana_137697": {
     "name": "江本夏渚",
@@ -357,7 +401,8 @@
     "stock": 7,
     "limit": 30,
     "start": "2025-08-16 19:00",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_emotonana_140474": {
     "name": "江本夏渚",
@@ -365,7 +410,8 @@
     "stock": 16,
     "limit": 40,
     "start": "2025-09-14 17:00",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_emotonana_140630": {
     "name": "江本夏渚",
@@ -373,7 +419,8 @@
     "stock": 0,
     "limit": 15,
     "start": "2025-09-15 21:30",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_emotonana_143927": {
     "name": "江本夏渚",
@@ -381,7 +428,8 @@
     "stock": 0,
     "limit": 20,
     "start": "2025-10-22 21:30",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_emotonana_144433": {
     "name": "江本夏渚",
@@ -389,7 +437,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2025-10-27 21:00",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_emotonana_145022": {
     "name": "江本夏渚",
@@ -397,7 +446,8 @@
     "stock": 0,
     "limit": 20,
     "start": "2025-10-31 22:30",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_emotonana_145960": {
     "name": "江本夏渚",
@@ -405,7 +455,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2025-11-10 21:30",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_emotonana_151057": {
     "name": "江本夏渚",
@@ -413,7 +464,8 @@
     "stock": 0,
     "limit": 25,
     "start": "2025-12-24 21:00",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_emotonana_152142": {
     "name": "江本夏渚",
@@ -421,7 +473,8 @@
     "stock": 0,
     "limit": 10,
     "start": "2025-12-31 19:00",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_emotonana_154273": {
     "name": "江本夏渚",
@@ -429,7 +482,8 @@
     "stock": 0,
     "limit": 20,
     "start": "2026-01-27 22:00",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_emotonana_157893": {
     "name": "江本夏渚",
@@ -437,7 +491,8 @@
     "stock": 0,
     "limit": 15,
     "start": "2026-02-28 22:30",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_kashiwabare_117138": {
     "name": "柏葉れん",
@@ -445,7 +500,8 @@
     "stock": 1,
     "limit": 20,
     "start": "2024-12-30 20:00",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_119199": {
     "name": "柏葉れん",
@@ -453,7 +509,8 @@
     "stock": 12,
     "limit": 30,
     "start": "2025-01-21 21:00",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_122111": {
     "name": "柏葉れん",
@@ -461,7 +518,8 @@
     "stock": 18,
     "limit": 30,
     "start": "2025-02-22 12:00",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_124842": {
     "name": "柏葉れん",
@@ -469,7 +527,8 @@
     "stock": 9,
     "limit": 20,
     "start": "2025-03-25 19:00",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_127274": {
     "name": "柏葉れん",
@@ -477,7 +536,8 @@
     "stock": 4,
     "limit": 30,
     "start": "2025-04-21 22:02",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_128549": {
     "name": "柏葉れん",
@@ -485,7 +545,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2025-05-05 21:00",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_129191": {
     "name": "柏葉れん",
@@ -493,7 +554,8 @@
     "stock": 1,
     "limit": 5,
     "start": "2025-05-12 19:05",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_129238": {
     "name": "柏葉れん",
@@ -501,7 +563,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2025-05-13 21:00",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_130843": {
     "name": "柏葉れん",
@@ -509,7 +572,8 @@
     "stock": 5,
     "limit": 30,
     "start": "2025-06-01 21:30",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_131122": {
     "name": "柏葉れん",
@@ -517,7 +581,8 @@
     "stock": 0,
     "limit": 40,
     "start": "2025-06-04 21:00",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_131277": {
     "name": "柏葉れん",
@@ -525,7 +590,8 @@
     "stock": 6,
     "limit": 9,
     "start": "2025-06-07 14:05",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_133957": {
     "name": "柏葉れん",
@@ -533,7 +599,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2025-07-06 21:00",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_135498": {
     "name": "柏葉れん",
@@ -541,7 +608,8 @@
     "stock": 2,
     "limit": 40,
     "start": "2025-07-24 20:00",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_135632": {
     "name": "柏葉れん",
@@ -549,7 +617,8 @@
     "stock": 7,
     "limit": 30,
     "start": "2025-07-25 22:00",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_136230": {
     "name": "柏葉れん",
@@ -557,7 +626,8 @@
     "stock": 3,
     "limit": 7,
     "start": "2025-07-31 19:40",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_137172": {
     "name": "柏葉れん",
@@ -565,7 +635,8 @@
     "stock": 0,
     "limit": 20,
     "start": "2025-08-10 21:00",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_137698": {
     "name": "柏葉れん",
@@ -573,7 +644,8 @@
     "stock": 0,
     "limit": 40,
     "start": "2025-08-16 19:00",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_140473": {
     "name": "柏葉れん",
@@ -581,7 +653,8 @@
     "stock": 0,
     "limit": 40,
     "start": "2025-09-14 17:00",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_140631": {
     "name": "柏葉れん",
@@ -589,7 +662,8 @@
     "stock": 0,
     "limit": 20,
     "start": "2025-09-15 21:30",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_140688": {
     "name": "柏葉れん",
@@ -597,7 +671,8 @@
     "stock": 0,
     "limit": 40,
     "start": "2025-09-16 19:00",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_143929": {
     "name": "柏葉れん",
@@ -605,7 +680,8 @@
     "stock": 0,
     "limit": 32,
     "start": "2025-10-22 21:30",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_145222": {
     "name": "柏葉れん",
@@ -613,7 +689,8 @@
     "stock": 0,
     "limit": 10,
     "start": "2025-11-01 22:00",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_145223": {
     "name": "柏葉れん",
@@ -621,7 +698,8 @@
     "stock": 0,
     "limit": 10,
     "start": "2025-11-01 22:00",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_145492": {
     "name": "柏葉れん",
@@ -629,7 +707,8 @@
     "stock": 0,
     "limit": 5,
     "start": "2025-11-03 22:00",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_145493": {
     "name": "柏葉れん",
@@ -637,7 +716,8 @@
     "stock": 0,
     "limit": 5,
     "start": "2025-11-03 22:00",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_145961": {
     "name": "柏葉れん",
@@ -645,7 +725,8 @@
     "stock": 2,
     "limit": 40,
     "start": "2025-11-10 21:30",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_151058": {
     "name": "柏葉れん",
@@ -653,7 +734,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2025-12-24 21:00",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_152144": {
     "name": "柏葉れん",
@@ -661,7 +743,8 @@
     "stock": 0,
     "limit": 20,
     "start": "2025-12-31 19:15",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_154274": {
     "name": "柏葉れん",
@@ -669,7 +752,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2026-01-27 22:00",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_kashiwabare_157889": {
     "name": "柏葉れん",
@@ -677,7 +761,8 @@
     "stock": 0,
     "limit": 20,
     "start": "2026-02-28 22:30",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_sezakikurum_117140": {
     "name": "瀬﨑くるみ",
@@ -685,7 +770,8 @@
     "stock": 0,
     "limit": 15,
     "start": "2024-12-30 20:00",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "dst_sezakikurum_119201": {
     "name": "瀬﨑くるみ",
@@ -693,7 +779,8 @@
     "stock": 4,
     "limit": 20,
     "start": "2025-01-21 21:00",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "dst_sezakikurum_122112": {
     "name": "瀬﨑くるみ",
@@ -701,7 +788,8 @@
     "stock": 19,
     "limit": 30,
     "start": "2025-02-22 12:00",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "dst_sezakikurum_124844": {
     "name": "瀬﨑くるみ",
@@ -709,7 +797,8 @@
     "stock": 6,
     "limit": 15,
     "start": "2025-03-25 19:00",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "dst_sezakikurum_127279": {
     "name": "瀬﨑くるみ",
@@ -717,7 +806,8 @@
     "stock": 9,
     "limit": 30,
     "start": "2025-04-21 22:09",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "dst_sezakikurum_128550": {
     "name": "瀬﨑くるみ",
@@ -725,7 +815,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2025-05-05 21:00",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "dst_sezakikurum_129192": {
     "name": "瀬﨑くるみ",
@@ -733,7 +824,8 @@
     "stock": 1,
     "limit": 5,
     "start": "2025-05-12 19:05",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "dst_sezakikurum_129239": {
     "name": "瀬﨑くるみ",
@@ -741,7 +833,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2025-05-13 21:00",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "dst_sezakikurum_130844": {
     "name": "瀬﨑くるみ",
@@ -749,7 +842,8 @@
     "stock": 0,
     "limit": 20,
     "start": "2025-06-01 21:30",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "dst_sezakikurum_131123": {
     "name": "瀬﨑くるみ",
@@ -757,7 +851,8 @@
     "stock": 0,
     "limit": 40,
     "start": "2025-06-04 21:00",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "dst_sezakikurum_131278": {
     "name": "瀬﨑くるみ",
@@ -765,7 +860,8 @@
     "stock": 5,
     "limit": 9,
     "start": "2025-06-07 14:05",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "dst_sezakikurum_133958": {
     "name": "瀬﨑くるみ",
@@ -773,7 +869,8 @@
     "stock": 0,
     "limit": 20,
     "start": "2025-07-06 21:00",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "dst_sezakikurum_135499": {
     "name": "瀬﨑くるみ",
@@ -781,7 +878,8 @@
     "stock": 0,
     "limit": 40,
     "start": "2025-07-24 20:00",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "dst_sezakikurum_135633": {
     "name": "瀬﨑くるみ",
@@ -789,7 +887,8 @@
     "stock": 0,
     "limit": 15,
     "start": "2025-07-25 22:00",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "dst_sezakikurum_136231": {
     "name": "瀬﨑くるみ",
@@ -797,7 +896,8 @@
     "stock": 0,
     "limit": 5,
     "start": "2025-07-31 19:40",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "dst_sezakikurum_137176": {
     "name": "瀬﨑くるみ",
@@ -805,7 +905,8 @@
     "stock": 0,
     "limit": 10,
     "start": "2025-08-10 21:00",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "dst_sezakikurum_137221": {
     "name": "瀬﨑くるみ",
@@ -813,7 +914,8 @@
     "stock": 0,
     "limit": 40,
     "start": "2025-08-11 21:00",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "dst_sezakikurum_137699": {
     "name": "瀬﨑くるみ",
@@ -821,7 +923,8 @@
     "stock": 0,
     "limit": 40,
     "start": "2025-08-16 19:00",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "dst_sezakikurum_140475": {
     "name": "瀬﨑くるみ",
@@ -829,7 +932,8 @@
     "stock": 2,
     "limit": 40,
     "start": "2025-09-14 17:00",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "dst_sezakikurum_140635": {
     "name": "瀬﨑くるみ",
@@ -837,7 +941,8 @@
     "stock": 0,
     "limit": 20,
     "start": "2025-09-15 21:30",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "dst_sezakikurum_143930": {
     "name": "瀬﨑くるみ",
@@ -845,7 +950,8 @@
     "stock": 0,
     "limit": 32,
     "start": "2025-10-22 21:30",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "dst_sezakikurum_145962": {
     "name": "瀬﨑くるみ",
@@ -853,7 +959,8 @@
     "stock": 6,
     "limit": 40,
     "start": "2025-11-10 21:30",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "dst_sezakikurum_151059": {
     "name": "瀬﨑くるみ",
@@ -861,7 +968,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2025-12-24 21:00",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "dst_sezakikurum_154275": {
     "name": "瀬﨑くるみ",
@@ -869,7 +977,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2026-01-27 22:00",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "dst_sezakikurum_157902": {
     "name": "瀬﨑くるみ",
@@ -877,7 +986,8 @@
     "stock": 0,
     "limit": 7,
     "start": "2026-02-28 22:30",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "chum_shinomiyak_127278": {
     "name": "詩之宮かこ",
@@ -885,7 +995,8 @@
     "stock": 11,
     "limit": 30,
     "start": "2025-04-21 22:11",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "chum_shinomiyak_128552": {
     "name": "詩之宮かこ",
@@ -893,7 +1004,8 @@
     "stock": 2,
     "limit": 30,
     "start": "2025-05-05 21:00",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "chum_shinomiyak_129195": {
     "name": "詩之宮かこ",
@@ -901,7 +1013,8 @@
     "stock": 2,
     "limit": 7,
     "start": "2025-05-12 19:05",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "chum_shinomiyak_129241": {
     "name": "詩之宮かこ",
@@ -909,7 +1022,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2025-05-13 21:00",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "chum_shinomiyak_130846": {
     "name": "詩之宮かこ",
@@ -917,7 +1031,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2025-06-01 21:30",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "chum_shinomiyak_131129": {
     "name": "詩之宮かこ",
@@ -925,7 +1040,8 @@
     "stock": 4,
     "limit": 40,
     "start": "2025-06-04 21:00",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "chum_shinomiyak_131280": {
     "name": "詩之宮かこ",
@@ -933,7 +1049,8 @@
     "stock": 9,
     "limit": 9,
     "start": "2025-06-07 14:05",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "chum_shinomiyak_133961": {
     "name": "詩之宮かこ",
@@ -941,7 +1058,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2025-07-06 21:00",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "chum_shinomiyak_135502": {
     "name": "詩之宮かこ",
@@ -949,7 +1067,8 @@
     "stock": 5,
     "limit": 40,
     "start": "2025-07-24 20:00",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "chum_shinomiyak_135636": {
     "name": "詩之宮かこ",
@@ -957,7 +1076,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2025-07-25 22:00",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "chum_shinomiyak_136233": {
     "name": "詩之宮かこ",
@@ -965,7 +1085,8 @@
     "stock": 3,
     "limit": 8,
     "start": "2025-07-31 19:40",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "chum_shinomiyak_137174": {
     "name": "詩之宮かこ",
@@ -973,7 +1094,8 @@
     "stock": 0,
     "limit": 20,
     "start": "2025-08-10 21:00",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "chum_shinomiyak_137701": {
     "name": "詩之宮かこ",
@@ -981,7 +1103,8 @@
     "stock": 5,
     "limit": 40,
     "start": "2025-08-16 19:00",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "chum_shinomiyak_140477": {
     "name": "詩之宮かこ",
@@ -989,7 +1112,8 @@
     "stock": 3,
     "limit": 40,
     "start": "2025-09-14 17:00",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "chum_shinomiyak_140638": {
     "name": "詩之宮かこ",
@@ -997,7 +1121,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2025-09-15 21:30",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "chum_shinomiyak_143932": {
     "name": "詩之宮かこ",
@@ -1005,7 +1130,8 @@
     "stock": 0,
     "limit": 37,
     "start": "2025-10-22 21:30",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "chum_shinomiyak_144962": {
     "name": "詩之宮かこ",
@@ -1013,7 +1139,8 @@
     "stock": 0,
     "limit": 40,
     "start": "2025-10-31 22:00",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "chum_shinomiyak_145964": {
     "name": "詩之宮かこ",
@@ -1021,7 +1148,8 @@
     "stock": 0,
     "limit": 35,
     "start": "2025-11-10 21:30",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "chum_shinomiyak_151061": {
     "name": "詩之宮かこ",
@@ -1029,7 +1157,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2025-12-24 21:00",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "chum_shinomiyak_152146": {
     "name": "詩之宮かこ",
@@ -1037,7 +1166,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2025-12-31 19:30",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "chum_shinomiyak_154277": {
     "name": "詩之宮かこ",
@@ -1045,7 +1175,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2026-01-27 22:00",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "chum_shinomiyak_157873": {
     "name": "詩之宮かこ",
@@ -1053,7 +1184,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2026-02-28 22:30",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "chumtoto_151824": {
     "name": "ChumToto",
@@ -1061,7 +1193,8 @@
     "stock": -57,
     "limit": 0,
     "start": "2025-12-28 22:55",
-    "creator_id": "chumtoto"
+    "creator_id": "chumtoto",
+    "remind_sent": false
   },
   "dst_sezakikurum_158083": {
     "name": "瀬﨑くるみ",
@@ -1069,7 +1202,8 @@
     "stock": 0,
     "limit": 10,
     "start": "2026-03-03 22:00",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "chum_shinomiyak_159585": {
     "name": "詩之宮かこ",
@@ -1077,7 +1211,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2026-03-19 21:00",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "chum_shinomiyak_159586": {
     "name": "詩之宮かこ",
@@ -1085,7 +1220,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2026-03-19 21:30",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "dst_miyaharaazu_161712": {
     "name": "宮原梓",
@@ -1093,7 +1229,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2026-04-08 22:30",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_162439": {
     "name": "宮原梓",
@@ -1101,7 +1238,8 @@
     "stock": 0,
     "limit": 20,
     "start": "2026-04-17 21:00",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_emotonana_162441": {
     "name": "江本夏渚",
@@ -1109,7 +1247,8 @@
     "stock": 0,
     "limit": 20,
     "start": "2026-04-17 21:00",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_kashiwabare_162437": {
     "name": "柏葉れん",
@@ -1117,7 +1256,8 @@
     "stock": 6,
     "limit": 30,
     "start": "2026-04-17 21:00",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_sezakikurum_162438": {
     "name": "瀬﨑くるみ",
@@ -1125,7 +1265,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2026-04-17 21:00",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "chum_shinomiyak_162440": {
     "name": "詩之宮かこ",
@@ -1133,7 +1274,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2026-04-17 21:00",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "dst_emotonana_162731": {
     "name": "江本夏渚",
@@ -1141,7 +1283,8 @@
     "stock": 4,
     "limit": 10,
     "start": "2026-04-21 20:30",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_emotonana_163699": {
     "name": "江本夏渚",
@@ -1149,7 +1292,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2026-04-29 22:00",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_kashiwabare_163841": {
     "name": "柏葉れん",
@@ -1157,7 +1301,8 @@
     "stock": 0,
     "limit": 15,
     "start": "2026-04-30 21:00",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "chum_shinomiyak_163839": {
     "name": "詩之宮かこ",
@@ -1165,7 +1310,8 @@
     "stock": 0,
     "limit": 20,
     "start": "2026-04-30 21:00",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "dst_miyaharaazu_163867": {
     "name": "宮原梓",
@@ -1173,7 +1319,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2026-04-30 21:00",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_emotonana_163911": {
     "name": "江本夏渚",
@@ -1181,7 +1328,8 @@
     "stock": 0,
     "limit": 5,
     "start": "2026-04-30 21:00",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_sezakikurum_163915": {
     "name": "瀬﨑くるみ",
@@ -1189,7 +1337,8 @@
     "stock": 0,
     "limit": 7,
     "start": "2026-04-30 21:00",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "dst_emotonana_164529": {
     "name": "江本夏渚",
@@ -1197,7 +1346,8 @@
     "stock": 0,
     "limit": 50,
     "start": "2026-05-06 21:30",
-    "creator_id": "dst_emotonana"
+    "creator_id": "dst_emotonana",
+    "remind_sent": false
   },
   "dst_miyaharaazu_165967": {
     "name": "宮原梓",
@@ -1205,7 +1355,8 @@
     "stock": 0,
     "limit": 25,
     "start": "2026-05-23 12:30",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_kashiwabare_165965": {
     "name": "柏葉れん",
@@ -1213,7 +1364,8 @@
     "stock": 0,
     "limit": 25,
     "start": "2026-05-23 12:30",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_sezakikurum_165966": {
     "name": "瀬﨑くるみ",
@@ -1221,7 +1373,8 @@
     "stock": 0,
     "limit": 25,
     "start": "2026-05-23 12:30",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "chum_shinomiyak_165968": {
     "name": "詩之宮かこ",
@@ -1229,7 +1382,8 @@
     "stock": 0,
     "limit": 25,
     "start": "2026-05-23 12:30",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "chumtoto_168077": {
     "name": "ChumToto",
@@ -1237,7 +1391,8 @@
     "stock": 0,
     "limit": 10,
     "start": "2026-06-11 19:00",
-    "creator_id": "chumtoto"
+    "creator_id": "chumtoto",
+    "remind_sent": false
   },
   "chumtoto_168078": {
     "name": "ChumToto",
@@ -1245,7 +1400,8 @@
     "stock": 0,
     "limit": 10,
     "start": "2026-06-11 19:00",
-    "creator_id": "chumtoto"
+    "creator_id": "chumtoto",
+    "remind_sent": false
   },
   "chumtoto_168080": {
     "name": "ChumToto",
@@ -1253,7 +1409,8 @@
     "stock": 0,
     "limit": 10,
     "start": "2026-06-11 19:00",
-    "creator_id": "chumtoto"
+    "creator_id": "chumtoto",
+    "remind_sent": false
   },
   "chumtoto_168081": {
     "name": "ChumToto",
@@ -1261,7 +1418,8 @@
     "stock": 0,
     "limit": 10,
     "start": "2026-06-11 19:00",
-    "creator_id": "chumtoto"
+    "creator_id": "chumtoto",
+    "remind_sent": false
   },
   "chumtoto_168083": {
     "name": "ChumToto",
@@ -1269,7 +1427,8 @@
     "stock": -4,
     "limit": 0,
     "start": "2026-06-11 19:00",
-    "creator_id": "chumtoto"
+    "creator_id": "chumtoto",
+    "remind_sent": false
   },
   "chumtoto_168084": {
     "name": "ChumToto",
@@ -1277,7 +1436,8 @@
     "stock": -6,
     "limit": 0,
     "start": "2026-09-02 14:00",
-    "creator_id": "chumtoto"
+    "creator_id": "chumtoto",
+    "remind_sent": false
   },
   "chumtoto_168086": {
     "name": "ChumToto",
@@ -1285,7 +1445,8 @@
     "stock": -13,
     "limit": 0,
     "start": "2026-09-02 14:20",
-    "creator_id": "chumtoto"
+    "creator_id": "chumtoto",
+    "remind_sent": false
   },
   "dst_miyaharaazu_168652": {
     "name": "宮原梓",
@@ -1293,7 +1454,8 @@
     "stock": 5,
     "limit": 40,
     "start": "2026-06-18 21:30",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_kashiwabare_168650": {
     "name": "柏葉れん",
@@ -1301,7 +1463,8 @@
     "stock": 3,
     "limit": 40,
     "start": "2026-06-18 21:30",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_sezakikurum_168651": {
     "name": "瀬﨑くるみ",
@@ -1309,7 +1472,8 @@
     "stock": 0,
     "limit": 40,
     "start": "2026-06-18 21:30",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "chum_shinomiyak_168653": {
     "name": "詩之宮かこ",
@@ -1317,7 +1481,8 @@
     "stock": 0,
     "limit": 40,
     "start": "2026-06-18 21:30",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "dst_miyaharaazu_170801": {
     "name": "宮原梓",
@@ -1325,7 +1490,8 @@
     "stock": 5,
     "limit": 40,
     "start": "2026-07-09 21:00",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_kashiwabare_170798": {
     "name": "柏葉れん",
@@ -1333,7 +1499,8 @@
     "stock": 10,
     "limit": 40,
     "start": "2026-07-09 21:00",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_sezakikurum_170799": {
     "name": "瀬﨑くるみ",
@@ -1341,7 +1508,8 @@
     "stock": 5,
     "limit": 50,
     "start": "2026-07-09 21:00",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "chum_shinomiyak_170803": {
     "name": "詩之宮かこ",
@@ -1349,7 +1517,8 @@
     "stock": 9,
     "limit": 50,
     "start": "2026-07-09 21:00",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "dst_miyaharaazu_172785": {
     "name": "宮原梓",
@@ -1357,7 +1526,8 @@
     "stock": 1,
     "limit": 5,
     "start": "2026-07-27 20:45",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_kashiwabare_172781": {
     "name": "柏葉れん",
@@ -1365,7 +1535,8 @@
     "stock": 0,
     "limit": 5,
     "start": "2026-07-27 19:15",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_sezakikurum_172782": {
     "name": "瀬﨑くるみ",
@@ -1373,7 +1544,8 @@
     "stock": 0,
     "limit": 5,
     "start": "2026-07-27 19:15",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "chum_shinomiyak_172788": {
     "name": "詩之宮かこ",
@@ -1381,7 +1553,8 @@
     "stock": 2,
     "limit": 5,
     "start": "2026-07-27 20:45",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "dst_miyaharaazu_173082": {
     "name": "宮原梓",
@@ -1389,7 +1562,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2026-07-31 21:00",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "chum_shinomiyak_173090": {
     "name": "詩之宮かこ",
@@ -1397,7 +1571,8 @@
     "stock": 0,
     "limit": 15,
     "start": "2026-07-31 21:00",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "dst_sezakikurum_175163": {
     "name": "瀬﨑くるみ",
@@ -1405,7 +1580,8 @@
     "stock": 0,
     "limit": 50,
     "start": "2026-08-20 21:15",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "dst_miyaharaazu_175201": {
     "name": "宮原梓",
@@ -1413,7 +1589,8 @@
     "stock": 11,
     "limit": 40,
     "start": "2026-08-20 21:30",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_kashiwabare_175197": {
     "name": "柏葉れん",
@@ -1421,7 +1598,8 @@
     "stock": 7,
     "limit": 40,
     "start": "2026-08-20 21:30",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_sezakikurum_175199": {
     "name": "瀬﨑くるみ",
@@ -1429,7 +1607,8 @@
     "stock": 9,
     "limit": 40,
     "start": "2026-08-20 21:30",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "chum_shinomiyak_175205": {
     "name": "詩之宮かこ",
@@ -1437,7 +1616,8 @@
     "stock": 0,
     "limit": 40,
     "start": "2026-08-20 21:30",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "dst_miyaharaazu_176628": {
     "name": "宮原梓",
@@ -1445,7 +1625,8 @@
     "stock": 0,
     "limit": 5,
     "start": "2026-08-31 18:45",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_kashiwabare_176627": {
     "name": "柏葉れん",
@@ -1453,7 +1634,8 @@
     "stock": 2,
     "limit": 5,
     "start": "2026-08-31 18:45",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_sezakikurum_176648": {
     "name": "瀬﨑くるみ",
@@ -1461,7 +1643,8 @@
     "stock": 1,
     "limit": 5,
     "start": "2026-08-31 20:15",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "chum_shinomiyak_176645": {
     "name": "詩之宮かこ",
@@ -1469,7 +1652,8 @@
     "stock": 0,
     "limit": 2,
     "start": "2026-08-31 20:15",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "dst_kashiwabare_178160": {
     "name": "柏葉れん",
@@ -1477,7 +1661,8 @@
     "stock": 0,
     "limit": 40,
     "start": "2026-09-16 20:45",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_miyaharaazu_179297": {
     "name": "宮原梓",
@@ -1485,7 +1670,8 @@
     "stock": 0,
     "limit": 20,
     "start": "2026-09-27 21:00",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_179298": {
     "name": "宮原梓",
@@ -1493,7 +1679,8 @@
     "stock": 0,
     "limit": 15,
     "start": "2026-09-27 21:05",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_kashiwabare_179293": {
     "name": "柏葉れん",
@@ -1501,7 +1688,8 @@
     "stock": 0,
     "limit": 15,
     "start": "2026-09-27 21:00",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_sezakikurum_179294": {
     "name": "瀬﨑くるみ",
@@ -1509,7 +1697,8 @@
     "stock": 0,
     "limit": 30,
     "start": "2026-09-27 21:00",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "chum_shinomiyak_179295": {
     "name": "詩之宮かこ",
@@ -1517,7 +1706,8 @@
     "stock": 0,
     "limit": 15,
     "start": "2026-09-27 21:00",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "chum_shinomiyak_179296": {
     "name": "詩之宮かこ",
@@ -1525,7 +1715,8 @@
     "stock": 0,
     "limit": 15,
     "start": "2026-09-27 21:05",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "dst_miyaharaazu_179754": {
     "name": "宮原梓",
@@ -1533,7 +1724,8 @@
     "stock": 0,
     "limit": 10,
     "start": "2026-10-01 21:00",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_miyaharaazu_179793": {
     "name": "宮原梓",
@@ -1541,7 +1733,8 @@
     "stock": 0,
     "limit": 10,
     "start": "2026-10-01 21:05",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "chum_shinomiyak_179798": {
     "name": "詩之宮かこ",
@@ -1549,7 +1742,8 @@
     "stock": 0,
     "limit": 5,
     "start": "2026-10-01 21:00",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "dst_miyaharaazu_182552": {
     "name": "宮原梓",
@@ -1557,7 +1751,8 @@
     "stock": 0,
     "limit": 40,
     "start": "2026-10-26 19:00",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_kashiwabare_182550": {
     "name": "柏葉れん",
@@ -1565,7 +1760,8 @@
     "stock": 0,
     "limit": 40,
     "start": "2026-10-26 19:00",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_sezakikurum_182551": {
     "name": "瀬﨑くるみ",
@@ -1573,7 +1769,8 @@
     "stock": 0,
     "limit": 40,
     "start": "2026-10-26 19:00",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "chum_shinomiyak_182553": {
     "name": "詩之宮かこ",
@@ -1581,7 +1778,8 @@
     "stock": 0,
     "limit": 40,
     "start": "2026-10-26 19:00",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "dst_miyaharaazu_185628": {
     "name": "宮原梓",
@@ -1589,7 +1787,8 @@
     "stock": 0,
     "limit": 50,
     "start": "2026-11-18 21:00",
-    "creator_id": "dst_miyaharaazu"
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
   },
   "dst_kashiwabare_185616": {
     "name": "柏葉れん",
@@ -1597,7 +1796,8 @@
     "stock": 0,
     "limit": 50,
     "start": "2026-11-18 21:00",
-    "creator_id": "dst_kashiwabare"
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   },
   "dst_sezakikurum_185624": {
     "name": "瀬﨑くるみ",
@@ -1605,7 +1805,8 @@
     "stock": 0,
     "limit": 50,
     "start": "2026-11-18 21:00",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "chum_shinomiyak_185629": {
     "name": "詩之宮かこ",
@@ -1613,22 +1814,34 @@
     "stock": 0,
     "limit": 50,
     "start": "2026-11-18 21:00",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   },
   "dst_sezakikurum_188505": {
     "name": "瀬﨑くるみ",
     "title": "【瀬﨑くるみ】クリスマスマルシェ",
-    "stock": 20,
+    "stock": 0,
     "limit": 20,
     "start": "2026-12-14 21:00",
-    "creator_id": "dst_sezakikurum"
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
   },
   "chum_shinomiyak_188506": {
     "name": "詩之宮かこ",
     "title": "ねむにゃんぼいまる(詩之宮かこ ボイスマルシェ)",
-    "stock": 30,
+    "stock": 25,
     "limit": 30,
     "start": "2026-12-14 18:40",
-    "creator_id": "chum_shinomiyak"
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
+  },
+  "chum_shinomiyak_188615": {
+    "name": "詩之宮かこ",
+    "title": "ねむにゃんぼいまる(詩之宮かこ ボイスマルシェ)",
+    "stock": 0,
+    "limit": 30,
+    "start": "2026-12-14 21:00",
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   }
 }

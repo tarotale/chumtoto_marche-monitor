@@ -1852,5 +1852,32 @@
     "start": "2026-12-23 21:00",
     "creator_id": "dst_kashiwabare",
     "remind_sent": false
+  },
+  "dst_miyaharaazu_189596": {
+    "name": "宮原梓",
+    "title": "【宮原梓】12月オンラインサイン会",
+    "stock": 45,
+    "limit": 45,
+    "start": "2026-12-23 21:00",
+    "creator_id": "dst_miyaharaazu",
+    "remind_sent": false
+  },
+  "dst_sezakikurum_189595": {
+    "name": "瀬﨑くるみ",
+    "title": "【瀬﨑くるみ】12月オンラインサイン会",
+    "stock": 45,
+    "limit": 45,
+    "start": "2026-12-23 21:00",
+    "creator_id": "dst_sezakikurum",
+    "remind_sent": false
+  },
+  "chum_shinomiyak_189597": {
+    "name": "詩之宮かこ",
+    "title": "【詩之宮かこ】12月オンラインサイン会",
+    "stock": 45,
+    "limit": 45,
+    "start": "2026-12-23 21:00",
+    "creator_id": "chum_shinomiyak",
+    "remind_sent": false
   }
 }

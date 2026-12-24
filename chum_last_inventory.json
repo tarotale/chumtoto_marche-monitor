@@ -1879,5 +1879,14 @@
     "start": "2026-12-23 21:00",
     "creator_id": "chum_shinomiyak",
     "remind_sent": true
+  },
+  "dst_kashiwabare_190088": {
+    "name": "柏葉れん",
+    "title": "【柏葉れん】12月オンラインサイン会 (追加販売)",
+    "stock": 10,
+    "limit": 10,
+    "start": "2026-12-24 21:00",
+    "creator_id": "dst_kashiwabare",
+    "remind_sent": false
   }
 }
